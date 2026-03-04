@@ -5,6 +5,7 @@ import './App.css'
 import UseEffectDemo  from './hooks/UseEffectDemo'
 import ReactMemoDemo from './HOC/ReactMemoDemo'
 import UseMemoDemo from './hooks/UseMemoDemo'
+import PropDrill from './basics/PropDrill'
 
 // function App() {
 //   const [count, setCount] = useState(0)
@@ -35,24 +36,27 @@ import UseMemoDemo from './hooks/UseMemoDemo'
 //   )
 // }
 
+// const users = [
+//   { id: 1, name: "Jeet" },
+//   { id: 2, name: "Rahul" },
+//   { id: 3, name: "Ankit" },
+//   { id: 4, name: "Priya" },
+//   { id: 5, name: "Neha" },
+//   { id: 6, name: "Amit" },
+//   { id: 7, name: "Sonal" },
+//   { id: 8, name: "Karan" },
+//   { id: 9, name: "Riya" },
+//   { id: 10, name: "Vikas" }
+// ];
 function App(){
-  const users = [
-    { id: 1, name: "Jeet" },
-    { id: 2, name: "Rahul" },
-    { id: 3, name: "Ankit" },
-    { id: 4, name: "Priya" },
-    { id: 5, name: "Neha" },
-    { id: 6, name: "Amit" },
-    { id: 7, name: "Sonal" },
-    { id: 8, name: "Karan" },
-    { id: 9, name: "Riya" },
-    { id: 10, name: "Vikas" }
-  ];
+  const user = "hede"
   return(
     <>
     {/* <UseEffectDemo/> */}
     {/* <ReactMemoDemo/> */}
-    <UseMemoDemo users={users}/>
+    {/* <UseMemoDemo users={users}/> */}
+    {/* <UseCallbackDemo users={users}/> */}
+    <PropDrill user={user}/>
     </>
   )
 }
